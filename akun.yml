@@ -1,0 +1,172 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Ruangan" [ref=e48] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/ruangan
+        - img [ref=e50]
+        - generic [ref=e53]: Ruangan
+      - link "Mutasi Ruangan" [ref=e54] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/mutasi-ruangan
+        - img [ref=e56]
+        - generic [ref=e59]: Mutasi Ruangan
+      - link "Permintaan Keluar" [ref=e60] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-keluar/permintaan
+        - img [ref=e62]
+        - generic [ref=e65]: Permintaan Keluar
+      - paragraph [ref=e66]: Laporan
+      - link "Log Tambah" [ref=e67] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-tambah
+        - img [ref=e69]
+        - generic [ref=e72]: Log Tambah
+      - link "Log Edit" [ref=e73] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-edit
+        - img [ref=e75]
+        - generic [ref=e78]: Log Edit
+      - link "Log Hapus" [ref=e79] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-hapus
+        - img [ref=e81]
+        - generic [ref=e84]: Log Hapus
+      - paragraph [ref=e85]: ADMIN
+      - link "Akun" [ref=e86] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/akun
+        - img [ref=e88]
+        - generic [ref=e91]: Akun
+      - link "Log Reset Akun" [ref=e92] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/akun/log-reset
+        - img [ref=e94]
+        - generic [ref=e97]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e98] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/akun/log-hapus
+        - img [ref=e100]
+        - generic [ref=e103]: Log Hapus Akun
+  - generic [ref=e104]:
+    - banner [ref=e105]:
+      - generic [ref=e106]:
+        - heading "Akun" [level=1] [ref=e109]
+        - generic [ref=e110]:
+          - button "AI Chat" [ref=e111] [cursor=pointer]:
+            - img [ref=e112]
+            - text: AI Chat
+          - button "admin Admin" [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]:
+              - generic [ref=e117]: admin
+              - generic [ref=e118]: Admin
+            - img [ref=e119]
+    - main [ref=e121]:
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - heading "Manajemen Akun" [level=2] [ref=e126]
+          - generic [ref=e127]:
+            - link "Export DOCX" [ref=e128] [cursor=pointer]:
+              - /url: http://127.0.0.1:8080/akun/export/docx
+            - link "Export PDF" [ref=e129] [cursor=pointer]:
+              - /url: http://127.0.0.1:8080/akun/export/pdf
+            - button "Tambah Akun" [ref=e130] [cursor=pointer]
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - generic [ref=e135]: Username
+              - generic [ref=e136]:
+                - img
+                - combobox "Username Cari username dengan suara" [ref=e137]
+                - button "Cari username dengan suara" [ref=e138] [cursor=pointer]:
+                  - img [ref=e139]
+            - generic [ref=e142]:
+              - generic [ref=e143]: Email
+              - generic [ref=e144]:
+                - img
+                - combobox "Email Cari email dengan suara" [ref=e145]
+                - button "Cari email dengan suara" [ref=e146] [cursor=pointer]:
+                  - img [ref=e147]
+          - generic [ref=e150]:
+            - generic [ref=e151]: Role
+            - generic [ref=e152]:
+              - generic [ref=e153]:
+                - checkbox "Admin" [ref=e154]
+                - generic [ref=e155]: Admin
+              - generic [ref=e156]:
+                - checkbox "Guru" [ref=e157]
+                - generic [ref=e158]: Guru
+              - generic [ref=e159]:
+                - checkbox "Manager" [ref=e160]
+                - generic [ref=e161]: Manager
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - generic [ref=e164]: Mulai
+              - textbox "Mulai" [ref=e165]
+            - generic [ref=e166]:
+              - generic [ref=e167]: Selesai
+              - textbox "Selesai" [ref=e168]
+            - link "Reset" [ref=e171] [cursor=pointer]:
+              - /url: http://127.0.0.1:8080/akun
+        - generic [ref=e172]:
+          - table [ref=e174]:
+            - rowgroup [ref=e175]:
+              - row "No Dibuat Username Email Role Aksi" [ref=e176]:
+                - columnheader "No" [ref=e177]
+                - columnheader "Dibuat" [ref=e178]
+                - columnheader "Username" [ref=e179]
+                - columnheader "Email" [ref=e180]
+                - columnheader "Role" [ref=e181]
+                - columnheader "Aksi" [ref=e182]
+            - rowgroup [ref=e183]:
+              - row "1 29/04/2026 08:38 guru guru@gudangph.test Guru Detail" [ref=e184]:
+                - cell "1" [ref=e185]
+                - cell "29/04/2026 08:38" [ref=e186]
+                - cell "guru" [ref=e187]
+                - cell "guru@gudangph.test" [ref=e188]
+                - cell "Guru" [ref=e189]
+                - cell "Detail" [ref=e190]:
+                  - link "Detail" [ref=e191] [cursor=pointer]:
+                    - /url: http://127.0.0.1:8080/akun/3
+              - row "2 29/04/2026 08:38 manager manager@gudangph.test Manager Detail" [ref=e192]:
+                - cell "2" [ref=e193]
+                - cell "29/04/2026 08:38" [ref=e194]
+                - cell "manager" [ref=e195]
+                - cell "manager@gudangph.test" [ref=e196]
+                - cell "Manager" [ref=e197]
+                - cell "Detail" [ref=e198]:
+                  - link "Detail" [ref=e199] [cursor=pointer]:
+                    - /url: http://127.0.0.1:8080/akun/2
+              - row "3 29/04/2026 08:38 admin brianhpbaru@gmail.com Admin Detail" [ref=e200]:
+                - cell "3" [ref=e201]
+                - cell "29/04/2026 08:38" [ref=e202]
+                - cell "admin" [ref=e203]
+                - cell "brianhpbaru@gmail.com" [ref=e204]
+                - cell "Admin" [ref=e205]
+                - cell "Detail" [ref=e206]:
+                  - link "Detail" [ref=e207] [cursor=pointer]:
+                    - /url: http://127.0.0.1:8080/akun/1
+          - generic [ref=e209]:
+            - button "Sebelumnya" [disabled] [ref=e210]
+            - spinbutton "Jumlah baris per halaman" [ref=e211]: "0"
+            - generic [ref=e212]: 1 / 1
+            - button "Berikutnya" [disabled] [ref=e213]

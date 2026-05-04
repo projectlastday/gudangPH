@@ -1,0 +1,6 @@
+.DS_Store
+.pi/
+.oculix/
+.playwright-cli/
+*.zip
+**/.env

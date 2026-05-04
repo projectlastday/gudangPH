@@ -1,0 +1,38 @@
+<?php
+
+namespace App\Http\Middleware;
+
+use App\Support\SystemSettings;
+use Closure;
+use Illuminate\Http\Request;
+use Symfony\Component\HttpFoundation\Response;
+
+class EnsurePermission
+{
+    public function handle(Request $request, Closure $next, string ...$permissions): Response
+    {
+        $user = $request->user();
+
+        if (! $user) {
+            return redirect()->route('login');
+        }
+
+        foreach ($permissions as $permission) {
+            if (! SystemSettings::userCan($user, $permission)) {
+                $fallbackUrl = route($user->preferredHomeRoute());
+
+                $referer = $request->headers->get('referer');
+                $appUrl = rtrim((string) config('app.url'), '/');
+                $redirectUrl = $fallbackUrl;
+
+                if ($referer && $appUrl !== '' && str_starts_with($referer, $appUrl) && ! str_contains($referer, $request->path())) {
+                    $redirectUrl = $referer;
+                }
+
+                return redirect()->to($redirectUrl)->with('error', 'Anda tidak punya hak akses untuk tindakan itu.');
+            }
+        }
+
+        return $next($request);
+    }
+}

@@ -1,0 +1,747 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Ruangan" [ref=e48] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/ruangan
+        - img [ref=e50]
+        - generic [ref=e53]: Ruangan
+      - link "Mutasi Ruangan" [ref=e54] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/mutasi-ruangan
+        - img [ref=e56]
+        - generic [ref=e59]: Mutasi Ruangan
+      - link "Permintaan Keluar" [ref=e60] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-keluar/permintaan
+        - img [ref=e62]
+        - generic [ref=e65]: Permintaan Keluar
+      - paragraph [ref=e66]: Laporan
+      - link "Log Tambah" [ref=e67] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-tambah
+        - img [ref=e69]
+        - generic [ref=e72]: Log Tambah
+      - link "Log Edit" [ref=e73] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-edit
+        - img [ref=e75]
+        - generic [ref=e78]: Log Edit
+      - link "Log Hapus" [ref=e79] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-hapus
+        - img [ref=e81]
+        - generic [ref=e84]: Log Hapus
+  - generic [ref=e85]:
+    - banner [ref=e86]:
+      - generic [ref=e87]:
+        - heading "Permintaan Barang Keluar" [level=1] [ref=e90]
+        - generic [ref=e91]:
+          - button "AI Chat" [ref=e92] [cursor=pointer]:
+            - img [ref=e93]
+            - text: AI Chat
+          - button "manager Manager" [ref=e96] [cursor=pointer]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: manager
+              - generic [ref=e99]: Manager
+            - img [ref=e100]
+    - main [ref=e102]:
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - heading "Permintaan Barang Keluar" [level=2] [ref=e107]
+          - generic [ref=e108]:
+            - link "Export DOCX" [ref=e109] [cursor=pointer]:
+              - /url: http://127.0.0.1:8080/barang-keluar/permintaan/export/docx
+            - link "Export PDF" [ref=e110] [cursor=pointer]:
+              - /url: http://127.0.0.1:8080/barang-keluar/permintaan/export/pdf
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114]:
+              - generic [ref=e115]: Cari Barang
+              - generic [ref=e116]:
+                - img
+                - combobox "Cari Barang Cari barang dengan suara" [ref=e117]
+                - button "Cari barang dengan suara" [ref=e118] [cursor=pointer]:
+                  - img [ref=e119]
+            - generic [ref=e122]:
+              - generic [ref=e123]: Nama Guru
+              - generic [ref=e124]:
+                - img
+                - combobox "Nama Guru Cari guru dengan suara" [ref=e125]
+                - button "Cari guru dengan suara" [ref=e126] [cursor=pointer]:
+                  - img [ref=e127]
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - generic [ref=e132]: Ruangan
+              - combobox "Ruangan" [ref=e133]
+            - generic [ref=e134]:
+              - generic [ref=e135]: Filter Ulasan
+              - generic [ref=e136]:
+                - img
+                - textbox "Filter Ulasan Cari ulasan dengan suara" [ref=e137]:
+                  - /placeholder: Ketik ulasan barang keluar...
+                - button "Cari ulasan dengan suara" [ref=e138] [cursor=pointer]:
+                  - img [ref=e139]
+            - generic [ref=e142]:
+              - generic [ref=e143]: Mulai
+              - textbox "Mulai" [ref=e144]
+            - generic [ref=e145]:
+              - generic [ref=e146]: Selesai
+              - textbox "Selesai" [ref=e147]
+          - link "Reset" [ref=e150] [cursor=pointer]:
+            - /url: http://127.0.0.1:8080/barang-keluar/permintaan
+        - table [ref=e152]:
+          - rowgroup [ref=e153]:
+            - row "No Tanggal Pengaju Ruangan Ulasan Jumlah Item Status Aksi" [ref=e154]:
+              - columnheader "No" [ref=e155]
+              - columnheader "Tanggal" [ref=e156]
+              - columnheader "Pengaju" [ref=e157]
+              - columnheader "Ruangan" [ref=e158]
+              - columnheader "Ulasan" [ref=e159]
+              - columnheader "Jumlah Item" [ref=e160]
+              - columnheader "Status" [ref=e161]
+              - columnheader "Aksi" [ref=e162]
+          - rowgroup [ref=e163]:
+            - 'row "1 29/05/2025 15:30 guru - Permintaan ruang guru #257 Kertas HVS A4 Batch 6, Globe Sedang Batch 13 2 Pending Review" [ref=e164]':
+              - cell "1" [ref=e165]
+              - cell "29/05/2025 15:30" [ref=e166]
+              - cell "guru" [ref=e167]
+              - cell "-" [ref=e168]
+              - 'cell "Permintaan ruang guru #257 Kertas HVS A4 Batch 6, Globe Sedang Batch 13" [ref=e169]':
+                - generic [ref=e170]: "Permintaan ruang guru #257"
+                - generic [ref=e171]: Kertas HVS A4 Batch 6, Globe Sedang Batch 13
+              - cell "2" [ref=e172]
+              - cell "Pending" [ref=e173]:
+                - generic [ref=e174]: Pending
+              - cell "Review" [ref=e175]:
+                - link "Review" [ref=e177] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/257
+            - 'row "2 29/05/2025 07:30 guru - Persiapan administrasi #256 Kartu Huruf Batch 16, Tenda Kecil 2 Pending Review" [ref=e178]':
+              - cell "2" [ref=e179]
+              - cell "29/05/2025 07:30" [ref=e180]
+              - cell "guru" [ref=e181]
+              - cell "-" [ref=e182]
+              - 'cell "Persiapan administrasi #256 Kartu Huruf Batch 16, Tenda Kecil" [ref=e183]':
+                - generic [ref=e184]: "Persiapan administrasi #256"
+                - generic [ref=e185]: Kartu Huruf Batch 16, Tenda Kecil
+              - cell "2" [ref=e186]
+              - cell "Pending" [ref=e187]:
+                - generic [ref=e188]: Pending
+              - cell "Review" [ref=e189]:
+                - link "Review" [ref=e191] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/256
+            - 'row "3 26/05/2025 07:30 guru - Permintaan UKS #247 Sabun Cuci Tangan 2 Pending Review" [ref=e192]':
+              - cell "3" [ref=e193]
+              - cell "26/05/2025 07:30" [ref=e194]
+              - cell "guru" [ref=e195]
+              - cell "-" [ref=e196]
+              - 'cell "Permintaan UKS #247 Sabun Cuci Tangan" [ref=e197]':
+                - generic [ref=e198]: "Permintaan UKS #247"
+                - generic [ref=e199]: Sabun Cuci Tangan
+              - cell "2" [ref=e200]
+              - cell "Pending" [ref=e201]:
+                - generic [ref=e202]: Pending
+              - cell "Review" [ref=e203]:
+                - link "Review" [ref=e205] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/247
+            - 'row "4 25/05/2025 20:30 guru - Pemakaian kelas #246 Tempat Sampah Kelas, Kartu Anggota 3 Pending Review" [ref=e206]':
+              - cell "4" [ref=e207]
+              - cell "25/05/2025 20:30" [ref=e208]
+              - cell "guru" [ref=e209]
+              - cell "-" [ref=e210]
+              - 'cell "Pemakaian kelas #246 Tempat Sampah Kelas, Kartu Anggota" [ref=e211]':
+                - generic [ref=e212]: "Pemakaian kelas #246"
+                - generic [ref=e213]: Tempat Sampah Kelas, Kartu Anggota
+              - cell "3" [ref=e214]
+              - cell "Pending" [ref=e215]:
+                - generic [ref=e216]: Pending
+              - cell "Review" [ref=e217]:
+                - link "Review" [ref=e219] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/246
+            - 'row "5 21/05/2025 05:30 guru - Permintaan aula #237 Kertas HVS A4 Batch 6, Kit Matematika Batch 15 5 Pending Review" [ref=e220]':
+              - cell "5" [ref=e221]
+              - cell "21/05/2025 05:30" [ref=e222]
+              - cell "guru" [ref=e223]
+              - cell "-" [ref=e224]
+              - 'cell "Permintaan aula #237 Kertas HVS A4 Batch 6, Kit Matematika Batch 15" [ref=e225]':
+                - generic [ref=e226]: "Permintaan aula #237"
+                - generic [ref=e227]: Kertas HVS A4 Batch 6, Kit Matematika Batch 15
+              - cell "5" [ref=e228]
+              - cell "Pending" [ref=e229]:
+                - generic [ref=e230]: Pending
+              - cell "Review" [ref=e231]:
+                - link "Review" [ref=e233] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/237
+            - 'row "6 20/05/2025 14:30 guru - Pengadaan internal lab komputer #236 Termometer Digital, Mikroskop Siswa 4 Pending Review" [ref=e234]':
+              - cell "6" [ref=e235]
+              - cell "20/05/2025 14:30" [ref=e236]
+              - cell "guru" [ref=e237]
+              - cell "-" [ref=e238]
+              - 'cell "Pengadaan internal lab komputer #236 Termometer Digital, Mikroskop Siswa" [ref=e239]':
+                - generic [ref=e240]: "Pengadaan internal lab komputer #236"
+                - generic [ref=e241]: Termometer Digital, Mikroskop Siswa
+              - cell "4" [ref=e242]
+              - cell "Pending" [ref=e243]:
+                - generic [ref=e244]: Pending
+              - cell "Review" [ref=e245]:
+                - link "Review" [ref=e247] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/236
+            - 'row "7 16/05/2025 15:30 guru - Kebutuhan aula #227 Rak Buku Kecil, Pointer Laser 2 Pending Review" [ref=e248]':
+              - cell "7" [ref=e249]
+              - cell "16/05/2025 15:30" [ref=e250]
+              - cell "guru" [ref=e251]
+              - cell "-" [ref=e252]
+              - 'cell "Kebutuhan aula #227 Rak Buku Kecil, Pointer Laser" [ref=e253]':
+                - generic [ref=e254]: "Kebutuhan aula #227"
+                - generic [ref=e255]: Rak Buku Kecil, Pointer Laser
+              - cell "2" [ref=e256]
+              - cell "Pending" [ref=e257]:
+                - generic [ref=e258]: Pending
+              - cell "Review" [ref=e259]:
+                - link "Review" [ref=e261] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/227
+            - 'row "8 16/05/2025 09:30 guru - Pemakaian lab komputer #226 Router Cadangan Batch 29, Cone Marker 4 Pending Review" [ref=e262]':
+              - cell "8" [ref=e263]
+              - cell "16/05/2025 09:30" [ref=e264]
+              - cell "guru" [ref=e265]
+              - cell "-" [ref=e266]
+              - 'cell "Pemakaian lab komputer #226 Router Cadangan Batch 29, Cone Marker" [ref=e267]':
+                - generic [ref=e268]: "Pemakaian lab komputer #226"
+                - generic [ref=e269]: Router Cadangan Batch 29, Cone Marker
+              - cell "4" [ref=e270]
+              - cell "Pending" [ref=e271]:
+                - generic [ref=e272]: Pending
+              - cell "Review" [ref=e273]:
+                - link "Review" [ref=e275] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/226
+            - 'row "9 12/05/2025 12:30 guru - Persiapan ruang guru #217 Lem Kertas, Kertas Origami 3 Pending Review" [ref=e276]':
+              - cell "9" [ref=e277]
+              - cell "12/05/2025 12:30" [ref=e278]
+              - cell "guru" [ref=e279]
+              - cell "-" [ref=e280]
+              - 'cell "Persiapan ruang guru #217 Lem Kertas, Kertas Origami" [ref=e281]':
+                - generic [ref=e282]: "Persiapan ruang guru #217"
+                - generic [ref=e283]: Lem Kertas, Kertas Origami
+              - cell "3" [ref=e284]
+              - cell "Pending" [ref=e285]:
+                - generic [ref=e286]: Pending
+              - cell "Review" [ref=e287]:
+                - link "Review" [ref=e289] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/217
+            - 'row "10 12/05/2025 03:30 guru - Pengadaan internal kegiatan lomba #216 Map Arsip Coklat, Rak Tabung Reaksi 3 Pending Review" [ref=e290]':
+              - cell "10" [ref=e291]
+              - cell "12/05/2025 03:30" [ref=e292]
+              - cell "guru" [ref=e293]
+              - cell "-" [ref=e294]
+              - 'cell "Pengadaan internal kegiatan lomba #216 Map Arsip Coklat, Rak Tabung Reaksi" [ref=e295]':
+                - generic [ref=e296]: "Pengadaan internal kegiatan lomba #216"
+                - generic [ref=e297]: Map Arsip Coklat, Rak Tabung Reaksi
+              - cell "3" [ref=e298]
+              - cell "Pending" [ref=e299]:
+                - generic [ref=e300]: Pending
+              - cell "Review" [ref=e301]:
+                - link "Review" [ref=e303] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/216
+            - 'row "11 07/05/2025 17:30 guru - Persiapan UKS #207 Poster Pahlawan Nasional Batch 19, Router Cadangan Batch 29 4 Pending Review" [ref=e304]':
+              - cell "11" [ref=e305]
+              - cell "07/05/2025 17:30" [ref=e306]
+              - cell "guru" [ref=e307]
+              - cell "-" [ref=e308]
+              - 'cell "Persiapan UKS #207 Poster Pahlawan Nasional Batch 19, Router Cadangan Batch 29" [ref=e309]':
+                - generic [ref=e310]: "Persiapan UKS #207"
+                - generic [ref=e311]: Poster Pahlawan Nasional Batch 19, Router Cadangan Batch 29
+              - cell "4" [ref=e312]
+              - cell "Pending" [ref=e313]:
+                - generic [ref=e314]: Pending
+              - cell "Review" [ref=e315]:
+                - link "Review" [ref=e317] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/207
+            - 'row "12 07/05/2025 09:30 guru - Persiapan kegiatan lomba #206 Novel Remaja, Tinta Printer Hitam 5 Pending Review" [ref=e318]':
+              - cell "12" [ref=e319]
+              - cell "07/05/2025 09:30" [ref=e320]
+              - cell "guru" [ref=e321]
+              - cell "-" [ref=e322]
+              - 'cell "Persiapan kegiatan lomba #206 Novel Remaja, Tinta Printer Hitam" [ref=e323]':
+                - generic [ref=e324]: "Persiapan kegiatan lomba #206"
+                - generic [ref=e325]: Novel Remaja, Tinta Printer Hitam
+              - cell "5" [ref=e326]
+              - cell "Pending" [ref=e327]:
+                - generic [ref=e328]: Pending
+              - cell "Review" [ref=e329]:
+                - link "Review" [ref=e331] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/206
+            - 'row "13 03/05/2025 00:30 guru - Kebutuhan ruang guru #197 Kertas HVS A4 Batch 6, Kartu Huruf Batch 16 3 Pending Review" [ref=e332]':
+              - cell "13" [ref=e333]
+              - cell "03/05/2025 00:30" [ref=e334]
+              - cell "guru" [ref=e335]
+              - cell "-" [ref=e336]
+              - 'cell "Kebutuhan ruang guru #197 Kertas HVS A4 Batch 6, Kartu Huruf Batch 16" [ref=e337]':
+                - generic [ref=e338]: "Kebutuhan ruang guru #197"
+                - generic [ref=e339]: Kertas HVS A4 Batch 6, Kartu Huruf Batch 16
+              - cell "3" [ref=e340]
+              - cell "Pending" [ref=e341]:
+                - generic [ref=e342]: Pending
+              - cell "Review" [ref=e343]:
+                - link "Review" [ref=e345] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/197
+            - 'row "14 02/05/2025 07:30 guru - Persiapan administrasi #196 Atlas Indonesia Batch 11, Keyboard USB Lab Batch 24 5 Pending Review" [ref=e346]':
+              - cell "14" [ref=e347]
+              - cell "02/05/2025 07:30" [ref=e348]
+              - cell "guru" [ref=e349]
+              - cell "-" [ref=e350]
+              - 'cell "Persiapan administrasi #196 Atlas Indonesia Batch 11, Keyboard USB Lab Batch 24" [ref=e351]':
+                - generic [ref=e352]: "Persiapan administrasi #196"
+                - generic [ref=e353]: Atlas Indonesia Batch 11, Keyboard USB Lab Batch 24
+              - cell "5" [ref=e354]
+              - cell "Pending" [ref=e355]:
+                - generic [ref=e356]: Pending
+              - cell "Review" [ref=e357]:
+                - link "Review" [ref=e359] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/196
+            - 'row "15 27/04/2025 18:30 guru - Distribusi kelas #187 Bola Voli, Glitter Craft 2 Pending Review" [ref=e360]':
+              - cell "15" [ref=e361]
+              - cell "27/04/2025 18:30" [ref=e362]
+              - cell "guru" [ref=e363]
+              - cell "-" [ref=e364]
+              - 'cell "Distribusi kelas #187 Bola Voli, Glitter Craft" [ref=e365]':
+                - generic [ref=e366]: "Distribusi kelas #187"
+                - generic [ref=e367]: Bola Voli, Glitter Craft
+              - cell "2" [ref=e368]
+              - cell "Pending" [ref=e369]:
+                - generic [ref=e370]: Pending
+              - cell "Review" [ref=e371]:
+                - link "Review" [ref=e373] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/187
+            - 'row "16 27/04/2025 09:30 guru - Distribusi perpustakaan #186 Balok Pecahan Batch 18, Keyboard USB Lab Batch 24 5 Pending Review" [ref=e374]':
+              - cell "16" [ref=e375]
+              - cell "27/04/2025 09:30" [ref=e376]
+              - cell "guru" [ref=e377]
+              - cell "-" [ref=e378]
+              - 'cell "Distribusi perpustakaan #186 Balok Pecahan Batch 18, Keyboard USB Lab Batch 24" [ref=e379]':
+                - generic [ref=e380]: "Distribusi perpustakaan #186"
+                - generic [ref=e381]: Balok Pecahan Batch 18, Keyboard USB Lab Batch 24
+              - cell "5" [ref=e382]
+              - cell "Pending" [ref=e383]:
+                - generic [ref=e384]: Pending
+              - cell "Review" [ref=e385]:
+                - link "Review" [ref=e387] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/186
+            - 'row "17 24/04/2025 03:30 guru - Pengadaan internal aula #177 Stempel Perpustakaan, Tensimeter Digital 5 Pending Review" [ref=e388]':
+              - cell "17" [ref=e389]
+              - cell "24/04/2025 03:30" [ref=e390]
+              - cell "guru" [ref=e391]
+              - cell "-" [ref=e392]
+              - 'cell "Pengadaan internal aula #177 Stempel Perpustakaan, Tensimeter Digital" [ref=e393]':
+                - generic [ref=e394]: "Pengadaan internal aula #177"
+                - generic [ref=e395]: Stempel Perpustakaan, Tensimeter Digital
+              - cell "5" [ref=e396]
+              - cell "Pending" [ref=e397]:
+                - generic [ref=e398]: Pending
+              - cell "Review" [ref=e399]:
+                - link "Review" [ref=e401] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/177
+            - 'row "18 23/04/2025 15:30 guru - Pengadaan internal kelas #176 Poster Pahlawan Nasional Batch 19, Crayon 24 Warna 5 Pending Review" [ref=e402]':
+              - cell "18" [ref=e403]
+              - cell "23/04/2025 15:30" [ref=e404]
+              - cell "guru" [ref=e405]
+              - cell "-" [ref=e406]
+              - 'cell "Pengadaan internal kelas #176 Poster Pahlawan Nasional Batch 19, Crayon 24 Warna" [ref=e407]':
+                - generic [ref=e408]: "Pengadaan internal kelas #176"
+                - generic [ref=e409]: Poster Pahlawan Nasional Batch 19, Crayon 24 Warna
+              - cell "5" [ref=e410]
+              - cell "Pending" [ref=e411]:
+                - generic [ref=e412]: Pending
+              - cell "Review" [ref=e413]:
+                - link "Review" [ref=e415] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/176
+            - 'row "19 19/04/2025 22:30 guru - Persiapan ruang guru #167 Net Badminton, Komik Edukasi 2 Pending Review" [ref=e416]':
+              - cell "19" [ref=e417]
+              - cell "19/04/2025 22:30" [ref=e418]
+              - cell "guru" [ref=e419]
+              - cell "-" [ref=e420]
+              - 'cell "Persiapan ruang guru #167 Net Badminton, Komik Edukasi" [ref=e421]':
+                - generic [ref=e422]: "Persiapan ruang guru #167"
+                - generic [ref=e423]: Net Badminton, Komik Edukasi
+              - cell "2" [ref=e424]
+              - cell "Pending" [ref=e425]:
+                - generic [ref=e426]: Pending
+              - cell "Review" [ref=e427]:
+                - link "Review" [ref=e429] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/167
+            - 'row "20 19/04/2025 04:30 guru - Pengadaan internal perpustakaan #166 Printer Canon TU Batch 22, Tali Skipping 5 Pending Review" [ref=e430]':
+              - cell "20" [ref=e431]
+              - cell "19/04/2025 04:30" [ref=e432]
+              - cell "guru" [ref=e433]
+              - cell "-" [ref=e434]
+              - 'cell "Pengadaan internal perpustakaan #166 Printer Canon TU Batch 22, Tali Skipping" [ref=e435]':
+                - generic [ref=e436]: "Pengadaan internal perpustakaan #166"
+                - generic [ref=e437]: Printer Canon TU Batch 22, Tali Skipping
+              - cell "5" [ref=e438]
+              - cell "Pending" [ref=e439]:
+                - generic [ref=e440]: Pending
+              - cell "Review" [ref=e441]:
+                - link "Review" [ref=e443] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/166
+            - 'row "21 15/04/2025 23:30 guru - Distribusi ruang guru #157 Lap Kaca, Tempat Sampah Kelas 4 Pending Review" [ref=e444]':
+              - cell "21" [ref=e445]
+              - cell "15/04/2025 23:30" [ref=e446]
+              - cell "guru" [ref=e447]
+              - cell "-" [ref=e448]
+              - 'cell "Distribusi ruang guru #157 Lap Kaca, Tempat Sampah Kelas" [ref=e449]':
+                - generic [ref=e450]: "Distribusi ruang guru #157"
+                - generic [ref=e451]: Lap Kaca, Tempat Sampah Kelas
+              - cell "4" [ref=e452]
+              - cell "Pending" [ref=e453]:
+                - generic [ref=e454]: Pending
+              - cell "Review" [ref=e455]:
+                - link "Review" [ref=e457] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/157
+            - 'row "22 15/04/2025 07:30 guru - Distribusi kelas #156 Penghapus Papan Batch 5, Sapu Lantai 5 Pending Review" [ref=e458]':
+              - cell "22" [ref=e459]
+              - cell "15/04/2025 07:30" [ref=e460]
+              - cell "guru" [ref=e461]
+              - cell "-" [ref=e462]
+              - 'cell "Distribusi kelas #156 Penghapus Papan Batch 5, Sapu Lantai" [ref=e463]':
+                - generic [ref=e464]: "Distribusi kelas #156"
+                - generic [ref=e465]: Penghapus Papan Batch 5, Sapu Lantai
+              - cell "5" [ref=e466]
+              - cell "Pending" [ref=e467]:
+                - generic [ref=e468]: Pending
+              - cell "Review" [ref=e469]:
+                - link "Review" [ref=e471] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/156
+            - 'row "23 11/04/2025 03:30 guru - Pengadaan internal kelas #147 Speaker Portable Aula Batch 25, Plester Gulung 2 Pending Review" [ref=e472]':
+              - cell "23" [ref=e473]
+              - cell "11/04/2025 03:30" [ref=e474]
+              - cell "guru" [ref=e475]
+              - cell "-" [ref=e476]
+              - 'cell "Pengadaan internal kelas #147 Speaker Portable Aula Batch 25, Plester Gulung" [ref=e477]':
+                - generic [ref=e478]: "Pengadaan internal kelas #147"
+                - generic [ref=e479]: Speaker Portable Aula Batch 25, Plester Gulung
+              - cell "2" [ref=e480]
+              - cell "Pending" [ref=e481]:
+                - generic [ref=e482]: Pending
+              - cell "Review" [ref=e483]:
+                - link "Review" [ref=e485] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/147
+            - 'row "24 10/04/2025 11:30 guru - Persiapan administrasi #146 Mouse Wireless Lab Batch 23, Termometer Digital 2 Pending Review" [ref=e486]':
+              - cell "24" [ref=e487]
+              - cell "10/04/2025 11:30" [ref=e488]
+              - cell "guru" [ref=e489]
+              - cell "-" [ref=e490]
+              - 'cell "Persiapan administrasi #146 Mouse Wireless Lab Batch 23, Termometer Digital" [ref=e491]':
+                - generic [ref=e492]: "Persiapan administrasi #146"
+                - generic [ref=e493]: Mouse Wireless Lab Batch 23, Termometer Digital
+              - cell "2" [ref=e494]
+              - cell "Pending" [ref=e495]:
+                - generic [ref=e496]: Pending
+              - cell "Review" [ref=e497]:
+                - link "Review" [ref=e499] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/146
+            - 'row "25 06/04/2025 06:30 guru - Persiapan lab komputer #137 Map Plastik Batch 7, Printer Canon TU Batch 22 3 Pending Review" [ref=e500]':
+              - cell "25" [ref=e501]
+              - cell "06/04/2025 06:30" [ref=e502]
+              - cell "guru" [ref=e503]
+              - cell "-" [ref=e504]
+              - 'cell "Persiapan lab komputer #137 Map Plastik Batch 7, Printer Canon TU Batch 22" [ref=e505]':
+                - generic [ref=e506]: "Persiapan lab komputer #137"
+                - generic [ref=e507]: Map Plastik Batch 7, Printer Canon TU Batch 22
+              - cell "3" [ref=e508]
+              - cell "Pending" [ref=e509]:
+                - generic [ref=e510]: Pending
+              - cell "Review" [ref=e511]:
+                - link "Review" [ref=e513] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/137
+            - 'row "26 05/04/2025 14:30 guru - Kebutuhan UKS #136 Atlas Indonesia Batch 11, Sabun Cuci Tangan 3 Pending Review" [ref=e514]':
+              - cell "26" [ref=e515]
+              - cell "05/04/2025 14:30" [ref=e516]
+              - cell "guru" [ref=e517]
+              - cell "-" [ref=e518]
+              - 'cell "Kebutuhan UKS #136 Atlas Indonesia Batch 11, Sabun Cuci Tangan" [ref=e519]':
+                - generic [ref=e520]: "Kebutuhan UKS #136"
+                - generic [ref=e521]: Atlas Indonesia Batch 11, Sabun Cuci Tangan
+              - cell "3" [ref=e522]
+              - cell "Pending" [ref=e523]:
+                - generic [ref=e524]: Pending
+              - cell "Review" [ref=e525]:
+                - link "Review" [ref=e527] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/136
+            - 'row "27 02/04/2025 04:30 guru - Persiapan lab komputer #127 Printer Canon TU Batch 22, Novel Remaja 2 Pending Review" [ref=e528]':
+              - cell "27" [ref=e529]
+              - cell "02/04/2025 04:30" [ref=e530]
+              - cell "guru" [ref=e531]
+              - cell "-" [ref=e532]
+              - 'cell "Persiapan lab komputer #127 Printer Canon TU Batch 22, Novel Remaja" [ref=e533]':
+                - generic [ref=e534]: "Persiapan lab komputer #127"
+                - generic [ref=e535]: Printer Canon TU Batch 22, Novel Remaja
+              - cell "2" [ref=e536]
+              - cell "Pending" [ref=e537]:
+                - generic [ref=e538]: Pending
+              - cell "Review" [ref=e539]:
+                - link "Review" [ref=e541] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/127
+            - 'row "28 01/04/2025 18:30 guru - Permintaan perpustakaan #126 Webcam HD 2 Pending Review" [ref=e542]':
+              - cell "28" [ref=e543]
+              - cell "01/04/2025 18:30" [ref=e544]
+              - cell "guru" [ref=e545]
+              - cell "-" [ref=e546]
+              - 'cell "Permintaan perpustakaan #126 Webcam HD" [ref=e547]':
+                - generic [ref=e548]: "Permintaan perpustakaan #126"
+                - generic [ref=e549]: Webcam HD
+              - cell "2" [ref=e550]
+              - cell "Pending" [ref=e551]:
+                - generic [ref=e552]: Pending
+              - cell "Review" [ref=e553]:
+                - link "Review" [ref=e555] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/126
+            - 'row "29 27/03/2025 23:30 guru - Persiapan lab komputer #117 Poster Pahlawan Nasional Batch 19, Cat Air Set 5 Pending Review" [ref=e556]':
+              - cell "29" [ref=e557]
+              - cell "27/03/2025 23:30" [ref=e558]
+              - cell "guru" [ref=e559]
+              - cell "-" [ref=e560]
+              - 'cell "Persiapan lab komputer #117 Poster Pahlawan Nasional Batch 19, Cat Air Set" [ref=e561]':
+                - generic [ref=e562]: "Persiapan lab komputer #117"
+                - generic [ref=e563]: Poster Pahlawan Nasional Batch 19, Cat Air Set
+              - cell "5" [ref=e564]
+              - cell "Pending" [ref=e565]:
+                - generic [ref=e566]: Pending
+              - cell "Review" [ref=e567]:
+                - link "Review" [ref=e569] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/117
+            - 'row "30 27/03/2025 17:30 guru - Persiapan UKS #116 Map Plastik Batch 7, Adaptor Proyektor Batch 28 5 Pending Review" [ref=e570]':
+              - cell "30" [ref=e571]
+              - cell "27/03/2025 17:30" [ref=e572]
+              - cell "guru" [ref=e573]
+              - cell "-" [ref=e574]
+              - 'cell "Persiapan UKS #116 Map Plastik Batch 7, Adaptor Proyektor Batch 28" [ref=e575]':
+                - generic [ref=e576]: "Persiapan UKS #116"
+                - generic [ref=e577]: Map Plastik Batch 7, Adaptor Proyektor Batch 28
+              - cell "5" [ref=e578]
+              - cell "Pending" [ref=e579]:
+                - generic [ref=e580]: Pending
+              - cell "Review" [ref=e581]:
+                - link "Review" [ref=e583] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/116
+            - 'row "31 22/03/2025 16:30 guru - Kebutuhan aula #107 Printer Canon TU Batch 22, Kamus Bahasa Inggris 5 Pending Review" [ref=e584]':
+              - cell "31" [ref=e585]
+              - cell "22/03/2025 16:30" [ref=e586]
+              - cell "guru" [ref=e587]
+              - cell "-" [ref=e588]
+              - 'cell "Kebutuhan aula #107 Printer Canon TU Batch 22, Kamus Bahasa Inggris" [ref=e589]':
+                - generic [ref=e590]: "Kebutuhan aula #107"
+                - generic [ref=e591]: Printer Canon TU Batch 22, Kamus Bahasa Inggris
+              - cell "5" [ref=e592]
+              - cell "Pending" [ref=e593]:
+                - generic [ref=e594]: Pending
+              - cell "Review" [ref=e595]:
+                - link "Review" [ref=e597] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/107
+            - 'row "32 22/03/2025 08:30 guru - Pemakaian ruang guru #106 Highlighter Batch 9, Pulpen Tanda Tangan 2 Pending Review" [ref=e598]':
+              - cell "32" [ref=e599]
+              - cell "22/03/2025 08:30" [ref=e600]
+              - cell "guru" [ref=e601]
+              - cell "-" [ref=e602]
+              - 'cell "Pemakaian ruang guru #106 Highlighter Batch 9, Pulpen Tanda Tangan" [ref=e603]':
+                - generic [ref=e604]: "Pemakaian ruang guru #106"
+                - generic [ref=e605]: Highlighter Batch 9, Pulpen Tanda Tangan
+              - cell "2" [ref=e606]
+              - cell "Pending" [ref=e607]:
+                - generic [ref=e608]: Pending
+              - cell "Review" [ref=e609]:
+                - link "Review" [ref=e611] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/106
+            - 'row "33 18/03/2025 13:30 guru - Pemakaian administrasi #097 Lap Kaca, Stempel Perpustakaan 4 Pending Review" [ref=e612]':
+              - cell "33" [ref=e613]
+              - cell "18/03/2025 13:30" [ref=e614]
+              - cell "guru" [ref=e615]
+              - cell "-" [ref=e616]
+              - 'cell "Pemakaian administrasi #097 Lap Kaca, Stempel Perpustakaan" [ref=e617]':
+                - generic [ref=e618]: "Pemakaian administrasi #097"
+                - generic [ref=e619]: Lap Kaca, Stempel Perpustakaan
+              - cell "4" [ref=e620]
+              - cell "Pending" [ref=e621]:
+                - generic [ref=e622]: Pending
+              - cell "Review" [ref=e623]:
+                - link "Review" [ref=e625] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/97
+            - 'row "34 18/03/2025 03:30 guru - Kebutuhan kelas #096 Router Cadangan Batch 29, Cairan Disinfektan 3 Pending Review" [ref=e626]':
+              - cell "34" [ref=e627]
+              - cell "18/03/2025 03:30" [ref=e628]
+              - cell "guru" [ref=e629]
+              - cell "-" [ref=e630]
+              - 'cell "Kebutuhan kelas #096 Router Cadangan Batch 29, Cairan Disinfektan" [ref=e631]':
+                - generic [ref=e632]: "Kebutuhan kelas #096"
+                - generic [ref=e633]: Router Cadangan Batch 29, Cairan Disinfektan
+              - cell "3" [ref=e634]
+              - cell "Pending" [ref=e635]:
+                - generic [ref=e636]: Pending
+              - cell "Review" [ref=e637]:
+                - link "Review" [ref=e639] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/96
+            - 'row "35 14/03/2025 11:30 guru - Permintaan perpustakaan #087 Revisi 3 Pompa Bola, Map Gantung 2 Pending Review" [ref=e640]':
+              - cell "35" [ref=e641]
+              - cell "14/03/2025 11:30" [ref=e642]
+              - cell "guru" [ref=e643]
+              - cell "-" [ref=e644]
+              - 'cell "Permintaan perpustakaan #087 Revisi 3 Pompa Bola, Map Gantung" [ref=e645]':
+                - generic [ref=e646]: "Permintaan perpustakaan #087 Revisi 3"
+                - generic [ref=e647]: Pompa Bola, Map Gantung
+              - cell "2" [ref=e648]
+              - cell "Pending" [ref=e649]:
+                - generic [ref=e650]: Pending
+              - cell "Review" [ref=e651]:
+                - link "Review" [ref=e653] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/87
+            - 'row "36 13/03/2025 19:30 guru - Pemakaian perpustakaan #086 Revisi 2 Spidol Whiteboard Batch 4, Map Gantung 4 Pending Review" [ref=e654]':
+              - cell "36" [ref=e655]
+              - cell "13/03/2025 19:30" [ref=e656]
+              - cell "guru" [ref=e657]
+              - cell "-" [ref=e658]
+              - 'cell "Pemakaian perpustakaan #086 Revisi 2 Spidol Whiteboard Batch 4, Map Gantung" [ref=e659]':
+                - generic [ref=e660]: "Pemakaian perpustakaan #086 Revisi 2"
+                - generic [ref=e661]: Spidol Whiteboard Batch 4, Map Gantung
+              - cell "4" [ref=e662]
+              - cell "Pending" [ref=e663]:
+                - generic [ref=e664]: Pending
+              - cell "Review" [ref=e665]:
+                - link "Review" [ref=e667] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/86
+            - 'row "37 08/03/2025 20:30 guru - Pemakaian lab komputer #077 Revisi 1 Buku Tulis Siswa Batch 1, Poster Pahlawan Nasional Batch 19 5 Pending Review" [ref=e668]':
+              - cell "37" [ref=e669]
+              - cell "08/03/2025 20:30" [ref=e670]
+              - cell "guru" [ref=e671]
+              - cell "-" [ref=e672]
+              - 'cell "Pemakaian lab komputer #077 Revisi 1 Buku Tulis Siswa Batch 1, Poster Pahlawan Nasional Batch 19" [ref=e673]':
+                - generic [ref=e674]: "Pemakaian lab komputer #077 Revisi 1"
+                - generic [ref=e675]: Buku Tulis Siswa Batch 1, Poster Pahlawan Nasional Batch 19
+              - cell "5" [ref=e676]
+              - cell "Pending" [ref=e677]:
+                - generic [ref=e678]: Pending
+              - cell "Review" [ref=e679]:
+                - link "Review" [ref=e681] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/77
+            - 'row "38 08/03/2025 04:30 guru - Pemakaian ruang guru #076 Revisi 4 Lap Kaca, Kamus Bahasa Inggris 4 Pending Review" [ref=e682]':
+              - cell "38" [ref=e683]
+              - cell "08/03/2025 04:30" [ref=e684]
+              - cell "guru" [ref=e685]
+              - cell "-" [ref=e686]
+              - 'cell "Pemakaian ruang guru #076 Revisi 4 Lap Kaca, Kamus Bahasa Inggris" [ref=e687]':
+                - generic [ref=e688]: "Pemakaian ruang guru #076 Revisi 4"
+                - generic [ref=e689]: Lap Kaca, Kamus Bahasa Inggris
+              - cell "4" [ref=e690]
+              - cell "Pending" [ref=e691]:
+                - generic [ref=e692]: Pending
+              - cell "Review" [ref=e693]:
+                - link "Review" [ref=e695] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/76
+            - 'row "39 05/03/2025 01:30 guru - Pengadaan internal perpustakaan #067 Revisi 3 Tali Skipping, Tensimeter Digital 4 Pending Review" [ref=e696]':
+              - cell "39" [ref=e697]
+              - cell "05/03/2025 01:30" [ref=e698]
+              - cell "guru" [ref=e699]
+              - cell "-" [ref=e700]
+              - 'cell "Pengadaan internal perpustakaan #067 Revisi 3 Tali Skipping, Tensimeter Digital" [ref=e701]':
+                - generic [ref=e702]: "Pengadaan internal perpustakaan #067 Revisi 3"
+                - generic [ref=e703]: Tali Skipping, Tensimeter Digital
+              - cell "4" [ref=e704]
+              - cell "Pending" [ref=e705]:
+                - generic [ref=e706]: Pending
+              - cell "Review" [ref=e707]:
+                - link "Review" [ref=e709] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/67
+            - 'row "40 04/03/2025 13:30 guru - Kebutuhan administrasi #066 Revisi 2 Tenda Kecil 2 Pending Review" [ref=e710]':
+              - cell "40" [ref=e711]
+              - cell "04/03/2025 13:30" [ref=e712]
+              - cell "guru" [ref=e713]
+              - cell "-" [ref=e714]
+              - 'cell "Kebutuhan administrasi #066 Revisi 2 Tenda Kecil" [ref=e715]':
+                - generic [ref=e716]: "Kebutuhan administrasi #066 Revisi 2"
+                - generic [ref=e717]: Tenda Kecil
+              - cell "2" [ref=e718]
+              - cell "Pending" [ref=e719]:
+                - generic [ref=e720]: Pending
+              - cell "Review" [ref=e721]:
+                - link "Review" [ref=e723] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/66
+            - 'row "41 28/02/2025 21:30 guru - Permintaan perpustakaan #057 Revisi 1 Mouse Wireless Lab Batch 23, Sabun Cuci Tangan 5 Pending Review" [ref=e724]':
+              - cell "41" [ref=e725]
+              - cell "28/02/2025 21:30" [ref=e726]
+              - cell "guru" [ref=e727]
+              - cell "-" [ref=e728]
+              - 'cell "Permintaan perpustakaan #057 Revisi 1 Mouse Wireless Lab Batch 23, Sabun Cuci Tangan" [ref=e729]':
+                - generic [ref=e730]: "Permintaan perpustakaan #057 Revisi 1"
+                - generic [ref=e731]: Mouse Wireless Lab Batch 23, Sabun Cuci Tangan
+              - cell "5" [ref=e732]
+              - cell "Pending" [ref=e733]:
+                - generic [ref=e734]: Pending
+              - cell "Review" [ref=e735]:
+                - link "Review" [ref=e737] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/57
+            - 'row "42 28/02/2025 04:30 guru - Pengadaan internal perpustakaan #056 Revisi 4 Balok Pecahan Batch 18, Sabun Cuci Tangan 3 Pending Review" [ref=e738]':
+              - cell "42" [ref=e739]
+              - cell "28/02/2025 04:30" [ref=e740]
+              - cell "guru" [ref=e741]
+              - cell "-" [ref=e742]
+              - 'cell "Pengadaan internal perpustakaan #056 Revisi 4 Balok Pecahan Batch 18, Sabun Cuci Tangan" [ref=e743]':
+                - generic [ref=e744]: "Pengadaan internal perpustakaan #056 Revisi 4"
+                - generic [ref=e745]: Balok Pecahan Batch 18, Sabun Cuci Tangan
+              - cell "3" [ref=e746]
+              - cell "Pending" [ref=e747]:
+                - generic [ref=e748]: Pending
+              - cell "Review" [ref=e749]:
+                - link "Review" [ref=e751] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/56
+            - 'row "43 23/02/2025 10:30 guru - Pemakaian ruang guru #047 Revisi 3 Sticky Notes Batch 8, Sikat Kamar Mandi 4 Pending Review" [ref=e752]':
+              - cell "43" [ref=e753]
+              - cell "23/02/2025 10:30" [ref=e754]
+              - cell "guru" [ref=e755]
+              - cell "-" [ref=e756]
+              - 'cell "Pemakaian ruang guru #047 Revisi 3 Sticky Notes Batch 8, Sikat Kamar Mandi" [ref=e757]':
+                - generic [ref=e758]: "Pemakaian ruang guru #047 Revisi 3"
+                - generic [ref=e759]: Sticky Notes Batch 8, Sikat Kamar Mandi
+              - cell "4" [ref=e760]
+              - cell "Pending" [ref=e761]:
+                - generic [ref=e762]: Pending
+              - cell "Review" [ref=e763]:
+                - link "Review" [ref=e765] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/47
+            - 'row "44 22/02/2025 22:30 guru - Permintaan administrasi #046 Revisi 2 Glitter Craft, Pointer Laser 2 Pending Review" [ref=e766]':
+              - cell "44" [ref=e767]
+              - cell "22/02/2025 22:30" [ref=e768]
+              - cell "guru" [ref=e769]
+              - cell "-" [ref=e770]
+              - 'cell "Permintaan administrasi #046 Revisi 2 Glitter Craft, Pointer Laser" [ref=e771]':
+                - generic [ref=e772]: "Permintaan administrasi #046 Revisi 2"
+                - generic [ref=e773]: Glitter Craft, Pointer Laser
+              - cell "2" [ref=e774]
+              - cell "Pending" [ref=e775]:
+                - generic [ref=e776]: Pending
+              - cell "Review" [ref=e777]:
+                - link "Review" [ref=e779] [cursor=pointer]:
+                  - /url: http://127.0.0.1:8080/barang-keluar/edit/46
+        - generic [ref=e781]:
+          - button "Sebelumnya" [disabled] [ref=e782]
+          - spinbutton "Jumlah baris per halaman" [ref=e783]: "0"
+          - generic [ref=e784]: 1 / 1
+          - button "Berikutnya" [disabled] [ref=e785]

@@ -1,0 +1,161 @@
+- generic [ref=e2] [box=0,0,1280,1289]:
+  - complementary [ref=e3] [box=0,0,200,720]:
+    - generic "Gudang PH" [ref=e4] [box=0,0,199,60]:
+      - img "Logo Website" [ref=e6] [box=16,-5,167,73]
+    - navigation "Navigasi utama" [ref=e7] [box=0,60,199,660]:
+      - paragraph [ref=e8] [box=12,72,175,15]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer] [box=12,91,175,36]:
+        - /url: http://127.0.0.1:8080/dasbor
+        - img [ref=e11] [box=24,99,18,20]
+        - generic [ref=e16] [box=54,99,45,20]: Dasbor
+      - paragraph [ref=e17] [box=12,147,175,15]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer] [box=12,166,175,36]:
+        - /url: http://127.0.0.1:8080/kategori
+        - img [ref=e20] [box=24,173,18,20]
+        - generic [ref=e22] [box=54,174,53,20]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer] [box=12,201,175,36]:
+        - /url: http://127.0.0.1:8080/barang
+        - img [ref=e25] [box=24,209,18,20]
+        - generic [ref=e28] [box=54,209,44,20]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer] [box=12,237,175,36]:
+        - /url: http://127.0.0.1:8080/barang-masuk
+        - img [ref=e31] [box=24,244,18,20]
+        - generic [ref=e34] [box=54,245,89,20]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer] [box=12,272,175,36]:
+        - /url: http://127.0.0.1:8080/barang-keluar
+        - img [ref=e37] [box=24,280,18,20]
+        - generic [ref=e40] [box=54,280,87,20]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer] [box=12,308,175,36]:
+        - /url: http://127.0.0.1:8080/stok-opname
+        - img [ref=e43] [box=24,315,18,20]
+        - generic [ref=e47] [box=54,316,84,20]: Stok Opname
+      - link "Ruangan" [ref=e48] [cursor=pointer] [box=12,343,175,36]:
+        - /url: http://127.0.0.1:8080/ruangan
+        - img [ref=e50] [box=24,351,18,20]
+        - generic [ref=e53] [box=54,351,55,20]: Ruangan
+      - link "Mutasi Ruangan" [ref=e54] [cursor=pointer] [box=12,379,175,36]:
+        - /url: http://127.0.0.1:8080/mutasi-ruangan
+        - img [ref=e56] [box=24,386,18,20]
+        - generic [ref=e59] [box=54,387,100,20]: Mutasi Ruangan
+      - link "Permintaan Keluar" [ref=e60] [cursor=pointer] [box=12,414,175,36]:
+        - /url: http://127.0.0.1:8080/barang-keluar/permintaan
+        - img [ref=e62] [box=24,422,18,20]
+        - generic [ref=e65] [box=54,422,114,20]: Permintaan Keluar
+      - paragraph [ref=e66] [box=12,470,175,15]: Laporan
+      - link "Log Tambah" [ref=e67] [cursor=pointer] [box=12,489,175,36]:
+        - /url: http://127.0.0.1:8080/log-tambah
+        - img [ref=e69] [box=24,496,18,20]
+        - generic [ref=e72] [box=54,497,77,20]: Log Tambah
+      - link "Log Edit" [ref=e73] [cursor=pointer] [box=12,524,175,36]:
+        - /url: http://127.0.0.1:8080/log-edit
+        - img [ref=e75] [box=24,532,18,20]
+        - generic [ref=e78] [box=54,532,50,20]: Log Edit
+      - link "Log Hapus" [ref=e79] [cursor=pointer] [box=12,560,175,36]:
+        - /url: http://127.0.0.1:8080/log-hapus
+        - img [ref=e81] [box=24,567,18,20]
+        - generic [ref=e84] [box=54,568,67,20]: Log Hapus
+      - paragraph [ref=e85] [box=12,615,175,15]: ADMIN
+      - link "Akun" [ref=e86] [cursor=pointer] [box=12,634,175,36]:
+        - /url: http://127.0.0.1:8080/akun
+        - img [ref=e88] [box=24,642,18,20]
+        - generic [ref=e91] [box=54,642,32,20]: Akun
+      - link "Log Reset Akun" [ref=e92] [cursor=pointer] [box=12,670,175,36]:
+        - /url: http://127.0.0.1:8080/akun/log-reset
+        - img [ref=e94] [box=24,677,18,20]
+        - generic [ref=e97] [box=54,678,97,20]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e98] [cursor=pointer] [box=12,705,175,36]:
+        - /url: http://127.0.0.1:8080/akun/log-hapus
+        - img [ref=e100] [box=24,713,18,20]
+        - generic [ref=e103] [box=54,713,102,20]: Log Hapus Akun
+  - generic [ref=e104] [box=200,0,1080,1289]:
+    - banner [ref=e105] [box=200,0,1080,96]:
+      - generic [ref=e106] [box=200,0,1080,95]:
+        - heading "Ruangan" [level=1] [ref=e109] [box=232,33,74,28]
+        - generic [ref=e110] [box=1023,20,225,55]:
+          - button "AI Chat" [ref=e111] [cursor=pointer] [box=1023,26,107,42]:
+            - img [ref=e112] [box=1040,39,16,16]
+            - text: AI Chat
+          - button "admin Admin" [ref=e115] [cursor=pointer] [box=1147,20,101,55]:
+            - generic [ref=e116] [box=1160,29,47,37]:
+              - generic [ref=e117] [box=1160,29,47,20]: admin
+              - generic [ref=e118] [box=1160,49,47,17]: Admin
+            - img [ref=e119] [box=1219,39,16,16]
+    - main [ref=e121] [box=200,96,1080,1193]:
+      - generic [ref=e123] [box=232,116,1016,1121]:
+        - generic [ref=e124] [box=256,140,968,42]:
+          - heading "Data Ruangan" [level=2] [ref=e126] [box=256,147,121,28]
+          - button "Tutup Form Ruangan" [expanded] [ref=e175] [cursor=pointer] [box=1052,140,172,42]
+        - generic [ref=e177] [box=256,206,968,471]:
+          - heading "Tambah Ruangan" [level=2] [ref=e179] [box=280,230,151,28]
+          - generic [ref=e180] [box=280,282,920,371]:
+            - generic [ref=e181] [box=280,282,920,288]:
+              - generic [ref=e182] [box=280,282,920,60]:
+                - generic [ref=e183] [box=280,282,920,12]: Nama Ruangan
+                - textbox "Nama Ruangan" [active] [ref=e184] [box=280,300,920,42]:
+                  - /placeholder: "Contoh: Lab Komputer / Kelas 10"
+              - generic [ref=e185] [box=280,366,448,60]:
+                - generic [ref=e186] [box=280,366,448,12]: Tipe Ruangan
+                - combobox "Tipe Ruangan" [ref=e187] [box=280,384,448,42]:
+                  - option "Pilih tipe..." [disabled] [selected] [box=0,0,0,0]
+                  - option "Ruang Kelas" [box=0,0,0,0]
+                  - option "Ruang Praktik / Laboratorium" [box=0,0,0,0]
+                  - option "Ruang Kantor / Administrasi" [box=0,0,0,0]
+                  - option "Fasilitas Umum" [box=0,0,0,0]
+              - generic [ref=e188] [box=752,366,448,60]:
+                - generic [ref=e189] [box=752,366,448,12]: Wali / PIC
+                - combobox "Wali / PIC" [ref=e190] [box=752,384,448,42]:
+                  - option "Belum dipilih" [selected] [box=0,0,0,0]
+                  - option "admin — Admin" [box=0,0,0,0]
+                  - option "guru — Guru" [box=0,0,0,0]
+                  - option "manager — Manager" [box=0,0,0,0]
+              - generic [ref=e191] [box=280,450,920,60]:
+                - generic [ref=e192] [box=280,450,920,12]: Tanggal
+                - textbox "Tanggal" [ref=e193] [box=280,468,920,42]:
+                  - /placeholder: YYYY-MM-DD HH:MM
+                  - text: 2026-05-02 15:11
+              - link "Tambah Akun" [ref=e195] [cursor=pointer] [box=1094,534,106,36]:
+                - /url: http://127.0.0.1:8080/akun?open_form=1
+            - button "Simpan Ruangan" [ref=e197] [cursor=pointer] [box=1054,611,146,42]
+        - generic [ref=e130] [box=288,733,904,245]:
+          - generic [ref=e131] [box=288,733,904,60]:
+            - generic [ref=e132] [box=288,733,440,60]:
+              - generic [ref=e133] [box=288,733,440,12]: Nama Ruangan
+              - combobox "Nama Ruangan" [ref=e134] [box=288,751,440,42]
+            - generic [ref=e135] [box=752,733,440,60]:
+              - generic [ref=e136] [box=752,733,440,12]: Nama PIC
+              - combobox "Nama PIC" [ref=e137] [box=752,751,440,42]
+          - generic [ref=e138] [box=288,817,904,60]:
+            - generic [ref=e139] [box=288,817,904,12]: Filter Barang
+            - combobox "Filter Barang" [ref=e140] [box=288,835,904,42]
+          - generic [ref=e141] [box=288,901,904,77]:
+            - generic [ref=e142] [box=288,918,400,60]:
+              - generic [ref=e143] [box=288,918,400,12]: Mulai
+              - textbox "Mulai" [ref=e144] [box=288,936,400,42]
+            - generic [ref=e145] [box=704,918,400,60]:
+              - generic [ref=e146] [box=704,918,400,12]: Selesai
+              - textbox "Selesai" [ref=e147] [box=704,936,400,42]
+            - link "Reset" [ref=e149] [cursor=pointer] [box=1120,936,72,42]:
+              - /url: http://127.0.0.1:8080/ruangan
+        - generic [ref=e150] [box=256,1034,968,179]:
+          - table [ref=e152] [box=257,1035,966,105]:
+            - rowgroup [ref=e153] [box=257,1035,966,45]:
+              - row "No Nama Ruangan Nama PIC Jumlah Barang Aksi" [ref=e154] [box=257,1035,966,45]:
+                - columnheader "No" [ref=e155] [box=257,1035,97,45]
+                - columnheader "Nama Ruangan" [ref=e156] [box=354,1035,256,45]
+                - columnheader "Nama PIC" [ref=e157] [box=610,1035,186,45]
+                - columnheader "Jumlah Barang" [ref=e158] [box=796,1035,253,45]
+                - columnheader "Aksi" [ref=e159] [box=1050,1035,173,45]
+            - rowgroup [ref=e160] [box=257,1079,966,61]:
+              - row "1 QA Room 2026 manager 0 Detail" [ref=e161] [box=257,1079,966,61]:
+                - cell "1" [ref=e162] [box=257,1079,97,61]
+                - cell "QA Room 2026" [ref=e163] [box=354,1079,256,61]
+                - cell "manager" [ref=e164] [box=610,1079,186,61]
+                - cell "0" [ref=e165] [box=796,1079,253,61]
+                - cell "Detail" [ref=e166] [box=1050,1079,173,61]:
+                  - link "Detail" [ref=e168] [cursor=pointer] [box=1066,1092,59,36]:
+                    - /url: http://127.0.0.1:8080/ruangan?detail=1
+          - generic [ref=e170] [box=540,1157,401,56]:
+            - button "Sebelumnya" [disabled] [ref=e171] [box=552,1165,110,40]
+            - spinbutton "Jumlah baris per halaman" [ref=e172] [box=669,1165,80,40]: "0"
+            - generic [ref=e173] [box=757,1175,64,20]: 1 / 1
+            - button "Berikutnya" [disabled] [ref=e174] [box=829,1165,99,40]

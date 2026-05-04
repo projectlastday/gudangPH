@@ -1,0 +1,157 @@
+<?php
+
+use App\Http\Controllers\AdminAkunController;
+use App\Http\Controllers\AdminWebsiteSettingsController;
+use App\Http\Controllers\AiChatController;
+use App\Http\Controllers\AkunController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\BarangController;
+use App\Http\Controllers\BarangMasukController;
+use App\Http\Controllers\DatabaseBackupController;
+use App\Http\Controllers\HalamanController;
+use App\Http\Controllers\KategoriController;
+use App\Http\Controllers\LogEditController;
+use App\Http\Controllers\LogHapusController;
+use App\Http\Controllers\LogTambahController;
+use App\Http\Controllers\OnboardingController;
+use App\Http\Controllers\PenarikanController;
+use App\Http\Controllers\StokOpnameController;
+use Illuminate\Support\Facades\Route;
+
+Route::middleware('guest')->group(function () {
+    Route::get('/login', [AuthController::class, 'loginForm'])->name('login');
+    Route::post('/login', [AuthController::class, 'login'])->name('login.submit');
+    Route::get('/login/otp/request', [AuthController::class, 'requestOtpForm'])->name('login.otp.request');
+    Route::post('/login/otp', [AuthController::class, 'kirimOtpLogin'])->name('login.otp.send');
+    Route::get('/login/otp', [AuthController::class, 'formOtpLogin'])->name('login.otp.form');
+    Route::post('/login/otp/verify', [AuthController::class, 'verifikasiOtpLogin'])->name('login.otp.verify');
+    Route::get('/auth/google', [AuthController::class, 'redirectGoogleLogin'])->name('google.login');
+});
+
+Route::get('/auth/google/callback', [AuthController::class, 'callbackGoogleLogin'])->name('google.callback');
+
+Route::redirect('/', '/dasbor');
+
+Route::middleware('auth')->group(function () {
+    Route::match(['get', 'post'], '/logout', [AuthController::class, 'logout'])->name('logout');
+
+    Route::get('/onboarding', [OnboardingController::class, 'start'])->name('onboarding.start');
+    Route::post('/onboarding', [OnboardingController::class, 'kirimOtp'])->name('onboarding.submit');
+    Route::get('/onboarding/verify', [OnboardingController::class, 'verifyForm'])->name('onboarding.verify');
+    Route::post('/onboarding/verify', [OnboardingController::class, 'verify'])->name('onboarding.verify.submit');
+    Route::post('/onboarding/resend-otp', [OnboardingController::class, 'resendOtp'])->name('onboarding.resend');
+    Route::get('/onboarding/google', [OnboardingController::class, 'google'])->name('onboarding.google');
+    Route::get('/onboarding/google/redirect', [AuthController::class, 'redirectGoogleConnect'])->name('onboarding.google.redirect');
+    Route::get('/onboarding/google/callback', [AuthController::class, 'callbackGoogleConnect'])->name('onboarding.google.callback');
+    Route::delete('/akun/google', [AuthController::class, 'putuskanGoogle'])->name('akun.google.putuskan');
+    Route::post('/onboarding/google/skip', [OnboardingController::class, 'skipGoogle'])->name('onboarding.google.skip');
+});
+
+Route::middleware(['auth', 'onboarding'])->group(function () {
+    Route::get('/dasbor', [HalamanController::class, 'dasbor'])->middleware('permission:dashboard.view')->name('dasbor');
+    Route::get('/akun/pengaturan', [AkunController::class, 'edit'])->name('akun.pengaturan');
+    Route::put('/akun/pengaturan', [AkunController::class, 'update'])->name('akun.pengaturan.update');
+
+    Route::get('/kategori', [KategoriController::class, 'index'])->middleware('permission:kategori.view')->name('kategori');
+    Route::get('/kategori/export/docx', [KategoriController::class, 'exportDocx'])->middleware('permission:kategori.view,export.docx')->name('kategori.export.docx');
+    Route::get('/kategori/export/pdf', [KategoriController::class, 'exportPdf'])->middleware(['permission:kategori.view,export.pdf', 'feature:pdf_export_enabled'])->name('kategori.export.pdf');
+    Route::get('/kategori/tambah', [KategoriController::class, 'tambah'])->middleware('permission:kategori.manage')->name('kategori.tambah');
+    Route::post('/kategori/tambah', [KategoriController::class, 'simpan'])->middleware('permission:kategori.manage')->name('kategori.simpan');
+    Route::get('/kategori/detail/{id}', [KategoriController::class, 'detail'])->middleware('permission:kategori.manage')->name('kategori.detail');
+    Route::get('/kategori/edit/{id}', [KategoriController::class, 'edit'])->middleware('permission:kategori.manage')->name('kategori.edit');
+    Route::put('/kategori/edit/{id}', [KategoriController::class, 'update'])->middleware('permission:kategori.manage')->name('kategori.update');
+    Route::delete('/kategori/hapus/{id}', [KategoriController::class, 'hapus'])->middleware('permission:kategori.manage')->name('kategori.hapus');
+    Route::patch('/kategori/pulihkan/{id}', [KategoriController::class, 'pulihkan'])->middleware('permission:kategori.manage')->name('kategori.pulihkan');
+
+    Route::get('/barang', [BarangController::class, 'index'])->middleware('permission:barang.view')->name('barang');
+    Route::get('/barang/export/docx', [BarangController::class, 'exportDocx'])->middleware('permission:barang.view,export.docx')->name('barang.export.docx');
+    Route::get('/barang/export/pdf', [BarangController::class, 'exportPdf'])->middleware(['permission:barang.view,export.pdf', 'feature:pdf_export_enabled'])->name('barang.export.pdf');
+    Route::get('/barang/tambah', [BarangController::class, 'tambah'])->middleware('permission:barang.manage')->name('barang.tambah');
+    Route::post('/barang/tambah', [BarangController::class, 'simpan'])->middleware('permission:barang.manage')->name('barang.simpan');
+    Route::get('/barang/edit/{id}', [BarangController::class, 'edit'])->middleware('permission:barang.manage')->name('barang.edit');
+    Route::put('/barang/edit/{id}', [BarangController::class, 'update'])->middleware('permission:barang.manage')->name('barang.update');
+    Route::delete('/barang/hapus/{id}', [BarangController::class, 'hapus'])->middleware('permission:barang.manage')->name('barang.hapus');
+    Route::patch('/barang/pulihkan/{id}', [BarangController::class, 'pulihkan'])->middleware('permission:barang.manage')->name('barang.pulihkan');
+
+    Route::get('/barang-masuk', [BarangMasukController::class, 'index'])->middleware('permission:barang_masuk.view')->name('barang-masuk');
+    Route::get('/barang-masuk/export/docx', [BarangMasukController::class, 'exportDocx'])->middleware('permission:barang_masuk.view,export.docx')->name('barang-masuk.export.docx');
+    Route::get('/barang-masuk/export/pdf', [BarangMasukController::class, 'exportPdf'])->middleware(['permission:barang_masuk.view,export.pdf', 'feature:pdf_export_enabled'])->name('barang-masuk.export.pdf');
+    Route::get('/barang-masuk/tambah', [BarangMasukController::class, 'tambah'])->middleware('permission:barang_masuk.manage')->name('barang-masuk.tambah');
+    Route::post('/barang-masuk/tambah', [BarangMasukController::class, 'simpan'])->middleware('permission:barang_masuk.manage')->name('barang-masuk.simpan');
+    Route::get('/barang-masuk/edit/{id}', [BarangMasukController::class, 'edit'])->middleware('permission:barang_masuk.view')->name('barang-masuk.edit');
+    Route::put('/barang-masuk/edit/{id}', [BarangMasukController::class, 'update'])->middleware('permission:barang_masuk.manage')->name('barang-masuk.update');
+    Route::delete('/barang-masuk/hapus/{id}', [BarangMasukController::class, 'hapus'])->middleware('permission:barang_masuk.manage')->name('barang-masuk.hapus');
+
+    Route::get('/barang-keluar', [PenarikanController::class, 'index'])->middleware('permission:barang_keluar.view')->name('barang-keluar');
+    Route::get('/barang-keluar/export/docx', [PenarikanController::class, 'exportDocx'])->middleware('permission:barang_keluar.view,export.docx')->name('barang-keluar.export.docx');
+    Route::get('/barang-keluar/export/pdf', [PenarikanController::class, 'exportPdf'])->middleware(['permission:barang_keluar.view,export.pdf', 'feature:pdf_export_enabled'])->name('barang-keluar.export.pdf');
+    Route::get('/barang-keluar/tambah', [PenarikanController::class, 'tambah'])->middleware('permission:barang_keluar.manage')->name('barang-keluar.tambah');
+    Route::post('/barang-keluar/tambah', [PenarikanController::class, 'simpan'])->middleware('permission:barang_keluar.manage')->name('barang-keluar.simpan');
+    Route::get('/barang-keluar/edit/{id}', [PenarikanController::class, 'edit'])->middleware('permission:barang_keluar.view')->name('barang-keluar.edit');
+    Route::put('/barang-keluar/edit/{id}', [PenarikanController::class, 'update'])->middleware('permission:barang_keluar.manage')->name('barang-keluar.update');
+    Route::delete('/barang-keluar/hapus/{id}', [PenarikanController::class, 'hapus'])->middleware('permission:barang_keluar.manage')->name('barang-keluar.hapus');
+    Route::get('/barang-keluar/permintaan', [PenarikanController::class, 'permintaan'])->middleware('permission:permintaan_keluar.view')->name('barang-keluar.permintaan');
+    Route::get('/barang-keluar/permintaan/export/docx', [PenarikanController::class, 'exportPermintaanDocx'])->middleware('permission:permintaan_keluar.view,export.docx')->name('barang-keluar.permintaan.export.docx');
+    Route::get('/barang-keluar/permintaan/export/pdf', [PenarikanController::class, 'exportPermintaanPdf'])->middleware(['permission:permintaan_keluar.view,export.pdf', 'feature:pdf_export_enabled'])->name('barang-keluar.permintaan.export.pdf');
+    Route::patch('/barang-keluar/setujui/{id}', [PenarikanController::class, 'setujui'])->middleware('permission:permintaan_keluar.review')->name('barang-keluar.setujui');
+    Route::patch('/barang-keluar/tolak/{id}', [PenarikanController::class, 'tolak'])->middleware('permission:permintaan_keluar.review')->name('barang-keluar.tolak');
+
+    Route::redirect('/penarikan', '/barang-keluar');
+    Route::redirect('/penarikan/tambah', '/barang-keluar/tambah');
+
+    Route::get('/stok-opname', [StokOpnameController::class, 'index'])->middleware('permission:stok_opname.view')->name('stok-opname');
+    Route::get('/stok-opname/export/docx', [StokOpnameController::class, 'exportDocx'])->middleware('permission:stok_opname.view,export.docx')->name('stok-opname.export.docx');
+    Route::get('/stok-opname/export/pdf', [StokOpnameController::class, 'exportPdf'])->middleware(['permission:stok_opname.view,export.pdf', 'feature:pdf_export_enabled'])->name('stok-opname.export.pdf');
+    Route::get('/stok-opname/tambah', [StokOpnameController::class, 'tambah'])->middleware('permission:stok_opname.manage')->name('stok-opname.tambah');
+    Route::post('/stok-opname/tambah', [StokOpnameController::class, 'simpan'])->middleware('permission:stok_opname.manage')->name('stok-opname.simpan');
+    Route::get('/stok-opname/edit/{id}', [StokOpnameController::class, 'edit'])->middleware('permission:stok_opname.manage')->name('stok-opname.edit');
+    Route::put('/stok-opname/edit/{id}', [StokOpnameController::class, 'update'])->middleware('permission:stok_opname.manage')->name('stok-opname.update');
+    Route::delete('/stok-opname/hapus/{id}', [StokOpnameController::class, 'hapus'])->middleware('permission:stok_opname.manage')->name('stok-opname.hapus');
+
+    Route::post('/ai-chat', [AiChatController::class, 'kirim'])->middleware(['permission:ai_chat.use', 'feature:ai_chat_enabled'])->name('ai-chat.kirim');
+
+    Route::get('/log-tambah', [LogTambahController::class, 'index'])->middleware('permission:log_tambah.view')->name('log-tambah');
+    Route::get('/log-tambah/export/docx', [LogTambahController::class, 'exportDocx'])->middleware('permission:log_tambah.view,export.docx')->name('log-tambah.export.docx');
+    Route::get('/log-tambah/export/pdf', [LogTambahController::class, 'exportPdf'])->middleware(['permission:log_tambah.view,export.pdf', 'feature:pdf_export_enabled'])->name('log-tambah.export.pdf');
+    Route::get('/log-edit', [LogEditController::class, 'index'])->middleware('permission:log_edit.view')->name('log-edit');
+    Route::get('/log-edit/export/docx', [LogEditController::class, 'exportDocx'])->middleware('permission:log_edit.view,export.docx')->name('log-edit.export.docx');
+    Route::get('/log-edit/export/pdf', [LogEditController::class, 'exportPdf'])->middleware(['permission:log_edit.view,export.pdf', 'feature:pdf_export_enabled'])->name('log-edit.export.pdf');
+    Route::get('/log-hapus', [LogHapusController::class, 'index'])->middleware('permission:log_hapus.view')->name('log-hapus');
+    Route::get('/log-hapus/export/docx', [LogHapusController::class, 'exportDocx'])->middleware('permission:log_hapus.view,export.docx')->name('log-hapus.export.docx');
+    Route::get('/log-hapus/export/pdf', [LogHapusController::class, 'exportPdf'])->middleware(['permission:log_hapus.view,export.pdf', 'feature:pdf_export_enabled'])->name('log-hapus.export.pdf');
+    Route::patch('/log-hapus/pulihkan-semua', [LogHapusController::class, 'pulihkanSemua'])->middleware('permission:log_hapus.view')->name('log-hapus.pulihkan-semua');
+    Route::patch('/log-hapus/pulihkan/kategori/{id}', [LogHapusController::class, 'pulihkanKategori'])->middleware('permission:log_hapus.view')->name('log-hapus.pulihkan-kategori');
+    Route::patch('/log-hapus/pulihkan/barang/{id}', [LogHapusController::class, 'pulihkanBarang'])->middleware('permission:log_hapus.view')->name('log-hapus.pulihkan-barang');
+    Route::patch('/log-hapus/pulihkan/barang-masuk/{id}', [LogHapusController::class, 'pulihkanBarangMasuk'])->middleware('permission:log_hapus.view')->name('log-hapus.pulihkan-barang-masuk');
+    Route::patch('/log-hapus/pulihkan/barang-keluar/{id}', [LogHapusController::class, 'pulihkanPenarikan'])->middleware('permission:log_hapus.view')->name('log-hapus.pulihkan-penarikan');
+    Route::delete('/log-hapus/hapus/kategori/{id}', [LogHapusController::class, 'hapusKategori'])->middleware('permission:log_hapus.view')->name('log-hapus.hapus-kategori');
+    Route::delete('/log-hapus/hapus/barang/{id}', [LogHapusController::class, 'hapusBarang'])->middleware('permission:log_hapus.view')->name('log-hapus.hapus-barang');
+    Route::delete('/log-hapus/hapus/barang-masuk/{id}', [LogHapusController::class, 'hapusBarangMasuk'])->middleware('permission:log_hapus.view')->name('log-hapus.hapus-barang-masuk');
+    Route::delete('/log-hapus/hapus/barang-keluar/{id}', [LogHapusController::class, 'hapusPenarikan'])->middleware('permission:log_hapus.view')->name('log-hapus.hapus-penarikan');
+
+    Route::get('/database/backup', [DatabaseBackupController::class, 'download'])->middleware('permission:database.backup')->name('admin.database.backup');
+    Route::get('/website/pengaturan', [AdminWebsiteSettingsController::class, 'index'])->middleware('permission:system_settings.manage')->name('admin.website-settings');
+    Route::post('/website/pengaturan/logo', [AdminWebsiteSettingsController::class, 'updateLogo'])->middleware('permission:system_settings.manage')->name('admin.website-settings.logo.update');
+    Route::post('/website/pengaturan/identitas', [AdminWebsiteSettingsController::class, 'updateIdentity'])->middleware('permission:system_settings.manage')->name('admin.website-settings.identity.update');
+    Route::post('/website/pengaturan/fitur', [AdminWebsiteSettingsController::class, 'updateFeatures'])->middleware('permission:system_settings.manage')->name('admin.website-settings.features.update');
+    Route::post('/website/pengaturan/hak-akses', [AdminWebsiteSettingsController::class, 'updatePermissions'])->middleware('permission:system_settings.manage')->name('admin.website-settings.permissions.update');
+    Route::post('/website/pengaturan/role', [AdminWebsiteSettingsController::class, 'createRole'])->middleware('permission:system_settings.manage')->name('admin.website-settings.roles.create');
+    Route::delete('/website/pengaturan/role/{id}', [AdminWebsiteSettingsController::class, 'deleteRole'])->middleware('permission:system_settings.manage')->name('admin.website-settings.roles.delete');
+
+    Route::get('/akun', [AdminAkunController::class, 'index'])->middleware('permission:akun.manage')->name('admin.akun.index');
+    Route::get('/akun/export/docx', [AdminAkunController::class, 'exportDocx'])->middleware('permission:akun.manage,export.docx')->name('admin.akun.export.docx');
+    Route::get('/akun/export/pdf', [AdminAkunController::class, 'exportPdf'])->middleware(['permission:akun.manage,export.pdf', 'feature:pdf_export_enabled'])->name('admin.akun.export.pdf');
+    Route::get('/akun/tambah', [AdminAkunController::class, 'tambah'])->middleware('permission:akun.manage')->name('admin.akun.tambah');
+    Route::post('/akun/tambah', [AdminAkunController::class, 'simpan'])->middleware('permission:akun.manage')->name('admin.akun.simpan');
+    Route::get('/akun/log-reset', [AdminAkunController::class, 'logReset'])->middleware('permission:akun.manage')->name('admin.akun.log-reset');
+    Route::get('/akun/log-reset/export/docx', [AdminAkunController::class, 'exportLogResetDocx'])->middleware('permission:akun.manage,export.docx')->name('admin.akun.log-reset.export.docx');
+    Route::get('/akun/log-reset/export/pdf', [AdminAkunController::class, 'exportLogResetPdf'])->middleware(['permission:akun.manage,export.pdf', 'feature:pdf_export_enabled'])->name('admin.akun.log-reset.export.pdf');
+    Route::get('/akun/log-hapus', [AdminAkunController::class, 'logHapus'])->middleware('permission:akun.manage')->name('admin.akun.log-hapus');
+    Route::get('/akun/log-hapus/export/docx', [AdminAkunController::class, 'exportLogHapusDocx'])->middleware('permission:akun.manage,export.docx')->name('admin.akun.log-hapus.export.docx');
+    Route::get('/akun/log-hapus/export/pdf', [AdminAkunController::class, 'exportLogHapusPdf'])->middleware(['permission:akun.manage,export.pdf', 'feature:pdf_export_enabled'])->name('admin.akun.log-hapus.export.pdf');
+    Route::patch('/akun/log-hapus/pulihkan-semua', [AdminAkunController::class, 'pulihkanSemua'])->middleware('permission:akun.manage')->name('admin.akun.log-hapus.pulihkan-semua');
+    Route::get('/akun/{id}', [AdminAkunController::class, 'detail'])->whereNumber('id')->middleware('permission:akun.manage')->name('admin.akun.detail');
+    Route::patch('/akun/{id}/reset', [AdminAkunController::class, 'reset'])->whereNumber('id')->middleware('permission:akun.manage')->name('admin.akun.reset');
+    Route::patch('/akun/{id}/pulihkan', [AdminAkunController::class, 'pulihkan'])->whereNumber('id')->middleware('permission:akun.manage')->name('admin.akun.pulihkan');
+    Route::delete('/akun/{id}', [AdminAkunController::class, 'hapus'])->whereNumber('id')->middleware('permission:akun.manage')->name('admin.akun.hapus');
+});

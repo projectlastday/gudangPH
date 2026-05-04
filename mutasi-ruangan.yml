@@ -1,0 +1,112 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Ruangan" [ref=e48] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/ruangan
+        - img [ref=e50]
+        - generic [ref=e53]: Ruangan
+      - link "Mutasi Ruangan" [ref=e54] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/mutasi-ruangan
+        - img [ref=e56]
+        - generic [ref=e59]: Mutasi Ruangan
+      - link "Permintaan Keluar" [ref=e60] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/barang-keluar/permintaan
+        - img [ref=e62]
+        - generic [ref=e65]: Permintaan Keluar
+      - paragraph [ref=e66]: Laporan
+      - link "Log Tambah" [ref=e67] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-tambah
+        - img [ref=e69]
+        - generic [ref=e72]: Log Tambah
+      - link "Log Edit" [ref=e73] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-edit
+        - img [ref=e75]
+        - generic [ref=e78]: Log Edit
+      - link "Log Hapus" [ref=e79] [cursor=pointer]:
+        - /url: http://127.0.0.1:8080/log-hapus
+        - img [ref=e81]
+        - generic [ref=e84]: Log Hapus
+  - generic [ref=e85]:
+    - banner [ref=e86]:
+      - generic [ref=e87]:
+        - heading "Mutasi Ruangan" [level=1] [ref=e90]
+        - generic [ref=e91]:
+          - button "AI Chat" [ref=e92] [cursor=pointer]:
+            - img [ref=e93]
+            - text: AI Chat
+          - button "manager Manager" [ref=e96] [cursor=pointer]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: manager
+              - generic [ref=e99]: Manager
+            - img [ref=e100]
+    - main [ref=e102]:
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - heading "Mutasi Ruangan" [level=2] [ref=e107]
+          - button "Tambah Mutasi Ruangan" [ref=e109] [cursor=pointer]
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - generic [ref=e114]: Ruangan Asal
+              - combobox "Ruangan Asal" [ref=e115]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Ruangan Tujuan
+              - combobox "Ruangan Tujuan" [ref=e118]
+          - generic [ref=e119]:
+            - generic [ref=e120]: Barang
+            - combobox "Barang" [ref=e121]
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - generic [ref=e124]: Mulai
+              - textbox "Mulai" [ref=e125]
+            - generic [ref=e126]:
+              - generic [ref=e127]: Selesai
+              - textbox "Selesai" [ref=e128]
+            - link "Reset" [ref=e130] [cursor=pointer]:
+              - /url: http://127.0.0.1:8080/mutasi-ruangan
+        - generic [ref=e131]:
+          - table [ref=e133]:
+            - rowgroup [ref=e134]:
+              - row "No Tanggal Asal Tujuan Barang Pembuat" [ref=e135]:
+                - columnheader "No" [ref=e136]
+                - columnheader "Tanggal" [ref=e137]
+                - columnheader "Asal" [ref=e138]
+                - columnheader "Tujuan" [ref=e139]
+                - columnheader "Barang" [ref=e140]
+                - columnheader "Pembuat" [ref=e141]
+            - rowgroup [ref=e142]:
+              - row "Belum ada mutasi ruangan." [ref=e143]:
+                - cell "Belum ada mutasi ruangan." [ref=e144]
+          - generic [ref=e146]:
+            - button "Sebelumnya" [disabled] [ref=e147]
+            - spinbutton "Jumlah baris per halaman" [ref=e148]: "0"
+            - generic [ref=e149]: 1 / 1
+            - button "Berikutnya" [disabled] [ref=e150]
